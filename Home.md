@@ -9,9 +9,9 @@ The main components of this library are LogsManager, Acquisition and Dataset.
 import LogsManager.*
 
 logsManager = LogsManager();
-acquisition = logsManager.getAcquisition('2017_FSS_Acceleration_Grossi_1');
+acquisition = logsManager.getAcquisition('2017_FSS_Skidpad_Grossi_1');
 data = acquisition.getDataset();
 
-plot(data.getTimeAxis(), data.getRPM());
+plot(data.getTimeAxis(), data.getSpeed());
 ```
-<img title="Output" src="https://imgur.com/qXVYjqd.png" width="300">
+<img title="Output" src="https://imgur.com/LjGIXEM.png" width="300">
