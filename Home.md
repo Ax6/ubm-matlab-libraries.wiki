@@ -12,6 +12,6 @@ logsManager = LogsManager();
 acquisition = logsManager.getAcquisition('2017_FSS_Acceleration_Grossi_1');
 data = acquisition.getDataset();
 
-plot(data.getTimeAxis(), data.getSpeed());
+plot(data.getTimeAxis(), data.getRPM());
 ```
-![Output](https://imgur.com/NHhPIpM)
+<img src="https://imgur.com/qXVYjqd.png" width="300">
