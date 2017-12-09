@@ -14,4 +14,4 @@ data = acquisition.getDataset();
 
 plot(data.getTimeAxis(), data.getRPM());
 ```
-<img src="https://imgur.com/qXVYjqd.png" width="300">
+<img title="Output" src="https://imgur.com/qXVYjqd.png" width="300">
