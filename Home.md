@@ -1,5 +1,16 @@
 The main purpose of this library is to help anyone that deals with logs acquired during races and tests and to quickly access and manipulate data easily.
 
-# Matlab enviroment
+## Matlab enviroment
 It is suggested to set as Run Path your main folder while this library is stored in a subfolder.
 The main components of this library are LogsManager, Acquisition and Dataset.
+
+## Example
+`
+import LogsManager.*
+
+logsManager = LogsManager();
+acquisition = logsManager.getAcquisition('2017_FSS_Acceleration_Grossi_1');
+dataset = acquisition.getDataset();
+
+plot(dataset.getTimeAxis(), dataset.getSpeed());
+`
