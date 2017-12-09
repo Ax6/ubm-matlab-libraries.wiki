@@ -7,7 +7,7 @@ The main components of this library are LogsManager, Acquisition and Dataset.
 ### Logs name
 All log names have been unified with the same criterion `Date_Location_Speciality_Driver_Attempt` for example `2017_FSG_Skidpad_Pascucci_1` or `2017_Imola_Test_null_1` the keyword `null` is used when the information is unknown.
 
-## Example
+## Usage example
 ```matlab
 import LogsManager.*
 
