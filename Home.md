@@ -5,7 +5,7 @@ It is suggested to set as Run Path your main folder while this library is stored
 The main components of this library are LogsManager, Acquisition and Dataset.
 
 ## Example
-```
+```matlab
 import LogsManager.*
 
 logsManager = LogsManager();
