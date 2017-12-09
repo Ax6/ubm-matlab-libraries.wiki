@@ -10,7 +10,8 @@ import LogsManager.*
 
 logsManager = LogsManager();
 acquisition = logsManager.getAcquisition('2017_FSS_Acceleration_Grossi_1');
-dataset = acquisition.getDataset();
+data = acquisition.getDataset();
 
-plot(dataset.getTimeAxis(), dataset.getSpeed());
+plot(data.getTimeAxis(), data.getSpeed());
 ```
+![Output](https://imgur.com/NHhPIpM)
