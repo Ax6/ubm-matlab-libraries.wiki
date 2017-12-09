@@ -5,12 +5,11 @@ It is suggested to set as Run Path your main folder while this library is stored
 The main components of this library are LogsManager, Acquisition and Dataset.
 
 ## Example
+`import LogsManager.*
 `
-import LogsManager.*
-
-logsManager = LogsManager();
-acquisition = logsManager.getAcquisition('2017_FSS_Acceleration_Grossi_1');
-dataset = acquisition.getDataset();
-
-plot(dataset.getTimeAxis(), dataset.getSpeed());
+`logsManager = LogsManager();
+`acquisition = logsManager.getAcquisition('2017_FSS_Acceleration_Grossi_1');
+`dataset = acquisition.getDataset();
+`
+`plot(dataset.getTimeAxis(), dataset.getSpeed());
 `
