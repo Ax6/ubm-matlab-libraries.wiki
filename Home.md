@@ -1,1 +1,5 @@
-Welcome to the ubm-matlab-data-analysis wiki!
+The main purpose of this library is to help anyone that deals with logs acquired during races and tests and to quickly access and manipulate data easily.
+
+# Matlab enviroment
+It is suggested to set as Run Path your main folder while this library is stored in a subfolder.
+The main components of this library are LogsManager, Acquisition and Dataset.
