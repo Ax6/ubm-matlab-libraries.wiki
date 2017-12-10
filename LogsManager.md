@@ -26,4 +26,25 @@ You can pass `MAIN_DIRECTORY` if you want to set a different log directory. When
 ### .getAcquisition(name)
 * `name` - Name of a log file
 
-Returns an instance of [`Acquisition`](Acquistion)
+Returns an instance of [`Acquisition`](Acquisition)
+
+### .getMergedDataset()
+Returns an instance of [`Dataset`](Dataset). The object will contain all data that have been selected combining the set methods.
+This method is useful if you need to handle with a single dataset multiple acquisitions data.
+
+### .getSelectedLogNames()
+Returns a cell array of log names that have been selected combining the set methods.
+If you need to access acquisitions separately but you still want to make a selection, you can cycle through this cell array and call the `.getAcquisition` method.
+
+### .setDates(dates)
+### .setLocations(locations)
+### .setSpecialities(specialities)
+### .setDrivers(drivers)
+### .setAttempts(attempts)
+* `dates|locations|specialities|drivers|attempts` - A cell array that specifies one or more `dates|locations|specialities|drivers|attempts` to be selected, if not set all `dates|locations|specialities|drivers|attempts` available will be selected.
+
+### .setVariables(variables)
+* `variables` - A cell array that specifies the data to be selected when merging datasets. If not set all data available will be selected. Using this method can be useful to speed up your code in those cases where large amount of data have to be merged.
+
+### .getRandomAcquisition()
+Returns an instance of [`Acquisition`](Acquisition) of a random log file. Names are internally randomised, it is possible to cycle through all N log files by calling this method N times.
