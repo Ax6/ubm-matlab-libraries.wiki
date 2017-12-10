@@ -34,7 +34,7 @@ This method is useful if you need to handle with a single dataset multiple acqui
 
 ### .getSelectedLogNames()
 Returns a cell array of log names that have been selected combining the set methods.
-If you need to access acquisitions separately but you still want to make a selection, you can cycle through this cell array and call the `.getAcquisition` method.
+If you need to access acquisitions separately but you still want to make a selection, you can cycle through this cell array and call the [`.getAcquisition`](#.getAcquisition) method.
 
 ### .setDates(dates)
 ### .setLocations(locations)
