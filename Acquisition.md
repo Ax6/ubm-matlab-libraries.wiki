@@ -17,40 +17,11 @@ acquisition = Acquisition('2017_FSS_Acceleration_Grossi_2');
 If a wrong `fileName` is passed it will result in an error.
 
 ## Methods
-
-### .getTimeAxis()
-
-### .setStartTime()
-
-### .getStartTime()
-
-### .setEndTime()
-
-### .getEndTime()
-
-### .getData()
+### .getName()
 Returns `fileName`
 
-### .getOriginalData()
+### .getDataset()
 Returns an instance of [`Dataset`](Dataset). The object will contain all data recorded in this acquisition.
-
-### .getSamplingFrequency()
-
-### .getAccelerometer()
-
-### .getGyroscope()
-
-### .getSpeed()
-
-### .getSteeringAngle()
-
-### .getThrottle()
-
-### .getBrakes()
-
-### .getDampers()
-
-### .getClutch()
 
 
 
