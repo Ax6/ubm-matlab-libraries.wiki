@@ -1,7 +1,9 @@
 LogsManager is a class that handles log files. You will usually need to instantiate this class once.
 
 ## Log files hierarchy 
-Before introducing this class is important to notice that log files (if they aren't already, which should be the case anyway) must be organised as it follows
+Before introducing this class is important to notice that log files must be organised as it follows.
+This structure should be already available on a shared folder, so you don't have to worry too much about this.
+
 ```
 MAIN_DIRECTORY . 
 +-- LocationA_Date1
