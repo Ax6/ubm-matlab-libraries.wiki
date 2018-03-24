@@ -7,7 +7,7 @@ It is suggested to set as Run Path your main folder while this library is stored
 The main components of this library are [`LogsManager`](LogsManager), [`Acquisition`](Acquisition) and [`Dataset`](Dataset).
 
 ### Data acquisitions directory
-On Matlab be sure to add to your path the MAIN_DIRECTORY, please refer to [`LogsManager#log-files-hierarchy`](Files hierarchy)
+On Matlab be sure to add to your path the MAIN_DIRECTORY, please refer to [`LogsManager#log-files-hierarchy`](logs hierarchy)
 
 ### Logs name
 All log names have been unified with the same criterion `Date_Location_Speciality_Driver_Attempt` for example `2017_FSG_Skidpad_Pascucci_1` or `2017_Imola_Test_null_1` the keyword `null` is used when the information is unknown.
