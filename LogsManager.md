@@ -25,8 +25,9 @@ myLogs = LogsManager();
 You can pass `MAIN_DIRECTORY` if you want to set a different log directory. When empty this parameter is internally set to `./Data/log_files/` by default.
 
 ## Methods
-### .getAcquisition(name)
+### .getAcquisition(name [, log_source])
 * `name` - Name of a log file
+* `log_source` (Optional) - Specify the type of [`LOG_SOURCE`](#log_source_default). Log source represents the entity which logged the data therefore how they are formatted. By default [`LOG_SOURCE_DEFAULT`](#log_source_default) is used.
 
 Returns an instance of [`Acquisition`](Acquisition)
 
@@ -50,3 +51,11 @@ If you need to access acquisitions separately but you still want to make a selec
 
 ### .getRandomAcquisition()
 Returns an instance of [`Acquisition`](Acquisition) of a random log file. Names are internally randomised, it is possible to cycle through all N log files by calling this method N times.
+
+## Attributes
+
+### LOG_SOURCE_DEFAULT
+Log source type to indicate file format acquired during races and tests.
+
+### LOG_SOURCE_INCA
+Log source type to indicate file format acquired through Inca Software.
