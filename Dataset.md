@@ -14,6 +14,18 @@ Instantiating an object is not advisable.
 VCU ECU sync is a critical problem of 2017 log files. Auto sync feature on initialization is disabled by default as it adds computation time and slow down analysis.
 
 ## Methods
+### .getData([, variable])
+* `variable` (Optional) - A string parameter that allows to select a single variable from all the data recorded.
+
+**Example**
+```
+% Everything is returned
+data = dataset.getData();
+
+% Only throttle is returned
+throttle = dataset.getData('Throttle');
+```
+
 ### .getTimeAxis()
 
 ### .setStartTime()
@@ -24,11 +36,7 @@ VCU ECU sync is a critical problem of 2017 log files. Auto sync feature on initi
 
 ### .getEndTime()
 
-### .getData()
-Returns `fileName`
-
 ### .getOriginalData()
-Returns an instance of [`Dataset`](Dataset). The object will contain all data recorded in this acquisition.
 
 ### .getSamplingFrequency()
 
