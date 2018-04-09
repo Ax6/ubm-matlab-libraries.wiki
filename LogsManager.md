@@ -31,6 +31,15 @@ You can pass `MAIN_DIRECTORY` if you want to set a different log directory. When
 
 Returns an instance of [`Acquisition`](Acquisition)
 
+**Example**
+```
+import LogsManager.*
+myLogs = LogsManager();
+
+raceAcquisition = myLogs.getAcquisition('2017_FSI_Autocross_Scatigna_1');
+incaAcquisition = myLogs.getAcquisition('prova_01', LogsManager.LOG_SOURCE_INCA);
+```
+
 ### .getMergedDataset()
 Returns an instance of [`Dataset`](Dataset). The object will contain all data that have been selected combining the set methods.
 This method is useful if you need to handle with a single dataset multiple acquisitions data.
