@@ -7,7 +7,7 @@ It is suggested to set as Run Path your main folder while this library is stored
 The main components of this library are [`LogsManager`](LogsManager), [`Acquisition`](Acquisition) and [`Dataset`](Dataset).
 
 ### Data acquisitions directory
-On Matlab be sure to add to your path the MAIN_DIRECTORY of log files.
+On Matlab be sure to add to your path (Folder and Subfolders) the MAIN_DIRECTORY of log files.
 By default MAIN_DIRECTORY folder is named _Data_.
 
 For more information refer to [`files hierarchy`](LogsManager#log-files-hierarchy)
