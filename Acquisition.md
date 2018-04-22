@@ -18,7 +18,7 @@ acquisition2 = Acquisition('20180413-1828(DisagioLambdaCilindro1)', LogsManager.
 
 ## Acquisition(fileName [, log_source])
 * `fileName` - Name of a log file
-* `log_source` (Optional) - Specify the type of [`SOURCE`](#source_default). Log source represents the entity which logged the data therefore how they are formatted. By default [`SOURCE_DEFAULT`](#source_default) is used.
+* `log_source` (Optional) - Specify the type of [`SOURCE`](#LogsManager/source_default). Log source represents the entity which logged the data therefore how they are formatted. By default [`SOURCE_DEFAULT`](LogsManager/#source_default) is used.
 
 If a wrong `fileName` is passed it will result in an error.
 
