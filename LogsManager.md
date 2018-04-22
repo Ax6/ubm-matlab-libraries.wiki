@@ -63,8 +63,11 @@ Returns an instance of [`Acquisition`](Acquisition) of a random log file. Names 
 
 ## Attributes
 
-### LOG_SOURCE_DEFAULT
+### SOURCE_DEFAULT
 Log source type to indicate file format acquired during races and tests.
 
-### LOG_SOURCE_INCA
+### SOURCE_INCA
 Log source type to indicate file format acquired through Inca Software.
+
+### SOURCE_LABVIEW
+Log source type to indicate file format acquired through LabView Software.
