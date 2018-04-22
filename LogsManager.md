@@ -13,6 +13,7 @@ MAIN_DIRECTORY .
 |       \-- Date1_LocationA_Speciality2_Driver1_2.mat
 +-- LocationA_Date2
 |   \-- mat
+|       \-- RandomNameIsSupportedButBetterNotDoThis.mat
 ...
 ```
 
