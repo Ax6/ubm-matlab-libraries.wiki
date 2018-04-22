@@ -28,7 +28,7 @@ You can pass `MAIN_DIRECTORY` if you want to set a different log directory. When
 ## Methods
 ### .getAcquisition(name [, log_source])
 * `name` - Name of a log file
-* `log_source` (Optional) - Specify the type of [`LOG_SOURCE`](#log_source_default). Log source represents the entity which logged the data therefore how they are formatted. By default [`LOG_SOURCE_DEFAULT`](#log_source_default) is used.
+* `log_source` (Optional) - Specify the type of [`SOURCE`](#source_default). Log source represents the entity which logged the data therefore how they are formatted. By default [`SOURCE_DEFAULT`](#source_default) is used.
 
 Returns an instance of [`Acquisition`](Acquisition)
 
@@ -38,7 +38,7 @@ import LogsManager.*
 myLogs = LogsManager();
 
 raceAcquisition = myLogs.getAcquisition('2017_FSI_Autocross_Scatigna_1');
-incaAcquisition = myLogs.getAcquisition('prova_01', LogsManager.LOG_SOURCE_INCA);
+incaAcquisition = myLogs.getAcquisition('prova_01', LogsManager.SOURCE_INCA);
 ```
 
 ### .getMergedDataset()
